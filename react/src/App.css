@@ -1,0 +1,133 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #eef2ff;
+  color: #202b42;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  padding: 1px 8px;
+}
+
+p {
+  margin: 16px 0;
+}
+
+.image-page {
+  max-width: 1000px;
+  margin: 56px auto;
+  padding: 0 20px;
+}
+
+.image-card {
+  overflow: hidden;
+  border: 1px solid #e0e6f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(32 43 66 / 8%);
+}
+
+.image-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 28px;
+}
+
+.image-card__eyebrow {
+  margin: 0 0 6px;
+  color: #64748b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.image-card h1 {
+  margin: 0;
+  color: #202b42;
+  font-size: 1.6rem;
+}
+
+.image-card__count {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #4656a5;
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.image-table-scroll {
+  overflow-x: auto;
+}
+
+.image-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.image-table th,
+.image-table td {
+  padding: 14px 28px;
+  border-top: 1px solid #e9edf4;
+  vertical-align: middle;
+}
+
+.image-table th {
+  background: #f8faff;
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.image-table td {
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.image-table__preview {
+  display: block;
+  width: 144px;
+  height: 88px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.image-table__name {
+  color: #202b42 !important;
+  font-weight: 700;
+}
+
+.image-table a {
+  color: #4f46e5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.image-table a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .image-page {
+    margin: 24px auto;
+    padding: 0 12px;
+  }
+
+  .image-card__header {
+    padding: 20px 16px;
+  }
+
+  .image-table th,
+  .image-table td {
+    padding: 12px 16px;
+  }
+}
